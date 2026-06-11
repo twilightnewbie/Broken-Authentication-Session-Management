@@ -19,7 +19,11 @@ data/
 # --- Cấu hình IDE  ---
 .vscode/
 .idea/
+.vs/
 
 # --- File rác của Hệ điều hành ---
 .DS_Store
 Thumbs.db
+
+# --- Build/artifact files ---
+auth_lab_image.tar

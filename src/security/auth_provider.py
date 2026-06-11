@@ -7,7 +7,7 @@ def generate_mfa_secret() -> str:
     """
     return pyotp.random_base32()
 
-def get_provisioning_uri(username: str, secret: str, issuer_name: str = "Auth Lab Security") -> str:
+def get_provisioning_uri(username: str, secret: str, issuer_name: str = "Broken Authentication & Session Management") -> str:
     """
     Tạo đường dẫn URI để sau này Frontend có thể dùng thư viện vẽ ra mã QR Code.
     Khi quét QR, app Google Authenticator sẽ lưu với tên issuer_name.

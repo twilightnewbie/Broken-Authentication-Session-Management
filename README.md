@@ -1,4 +1,4 @@
-# 🛡️ Broken Authentication & Session Management Lab
+# Broken Authentication & Session Management
 
 Dự án này là môi trường thực nghiệm (Lab) được xây dựng bằng Python nhằm minh họa và phân tích các lỗ hổng bảo mật nghiêm trọng liên quan đến Xác thực và Quản lý phiên (OWASP Top 10). 
 

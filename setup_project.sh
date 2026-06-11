@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "🚀 Bắt đầu khởi tạo hệ thống Lab: Broken Authentication & Session Management..."
+echo "🚀 Bắt đầu khởi tạo hệ thống: Broken Authentication & Session Management..."
 
 # 1. Tạo môi trường ảo
 echo "📦 Khởi tạo Virtual Environment..."
@@ -41,7 +41,7 @@ aiohttp
 EOF
 
 cat << 'EOF' > README.md
-# 🛡️ Broken Authentication & Session Management Lab
+# Broken Authentication & Session Management
 
 Dự án này là môi trường thực nghiệm (Lab) được xây dựng bằng **FastAPI** (Python) nhằm minh họa và phân tích các lỗ hổng bảo mật nghiêm trọng liên quan đến Xác thực và Quản lý phiên (OWASP Top 10). 
 
