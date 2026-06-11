@@ -21,3 +21,5 @@ Dự án được thiết kế theo kiến trúc phân tầng (Layered Architect
 1. Kích hoạt môi trường: `source venv/bin/activate`
 2. Cài đặt thư viện: `pip install -r requirements.txt`
 3. Chạy server: `uvicorn src.main:app --reload`
+   Link demo:
+https://drive.google.com/drive/folders/1M31fqVg6tiTD4GQVXOZoL48hrKluDrwG?usp=drive_link
